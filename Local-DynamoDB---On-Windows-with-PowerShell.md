@@ -13,6 +13,7 @@ Local DynamoDB - On Windows with PowerShell
 1. Change directory to where the extracted files are.
 
 1. Start local DynamoDB. Run `java -D"java.library.path=./DynamoDBLocal_lib" -jar DynamoDBLocal.jar`
+(`java -Djava.library.path=./DynamoDBLocal_lib -jar DynamoDBLocal.jar -sharedDb` for Mac)
 
 1. Open separate PowerShell window
 
