@@ -16,7 +16,7 @@
 ```
 
 ## Update Complaint Mutation
-```
+```graphql
 mutation update($id: ID!, $c: ComplaintUpdate!){
   UpdateComplaint(id: $id, complaint: $c){
     id,
@@ -26,7 +26,7 @@ mutation update($id: ID!, $c: ComplaintUpdate!){
 ```
 
 #### Query Variables 
-```
+```graphql
 {
     "id": "2020-001",
     "c": {
