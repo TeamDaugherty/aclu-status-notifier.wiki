@@ -1,5 +1,5 @@
 ## Get Complaint Query
-```json
+```graphql
 {
   Complaint(id: "2020-001") {
     id,
@@ -16,7 +16,7 @@
 ```
 
 ## Update Complaint Mutation
-```json
+```
 mutation update($id: ID!, $c: ComplaintUpdate!){
   UpdateComplaint(id: $id, complaint: $c){
     id,
